@@ -3,52 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TOUBISSI - الرباط vs سلا</title>
+  <title>TOUBISSI - مشهد تمثيلي بالكود (40 ثانية)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="reel" id="scene">
-    <div class="badge">TOUBISSI • مقارنة الرباط وسلا</div>
-    <h1 id="title">خطوط الطوبيس: الرباط vs سلا</h1>
-    <p class="sub" id="subtitle">المركوب بين يديك</p>
+    <header class="hud">
+      <span class="pill">TOUBISSI • الرباط</span>
+      <span class="clock" id="clock">08:15</span>
+    </header>
 
-    <div class="stats-grid">
-      <div class="stat-card">
-        <span class="label">الرباط (تغطية الخطوط)</span>
-        <strong class="num" id="rabat-lines">0</strong>
-      </div>
-      <div class="stat-card">
-        <span class="label">سلا (تغطية الخطوط)</span>
-        <strong class="num" id="sale-lines">0</strong>
+    <div class="sky">
+      <div class="stop-sign">🚏 محطة الرباط</div>
+      <div class="bus" id="bus">🚌</div>
+      <div class="road"></div>
+    </div>
+
+    <div class="stage">
+      <div class="bubble" id="bubble">أوووف… هادي نص ساعة وأنا كنتسنى!</div>
+
+      <div class="character" id="character">
+        <div class="head">
+          <div class="hair"></div>
+          <div class="eyes" id="eyes">• •</div>
+          <div class="mouth" id="mouth">~</div>
+        </div>
+        <div class="torso">
+          <div class="shirt"></div>
+          <div class="bag"></div>
+        </div>
+        <div class="phone" id="phone">
+          <div class="phone-screen">
+            <div class="app-name">TOUBISSI</div>
+            <div class="eta" id="eta">باقي 5 د</div>
+            <div class="mini-bar"><span id="eta-bar"></span></div>
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="bars">
-      <div class="bar-row">
-        <span>زمن الانتظار فـ الرباط (بلا تتبّع)</span>
-        <div class="track"><div class="fill bad" id="bar-rabat"></div></div>
-        <strong id="val-rabat">22 د</strong>
-      </div>
-      <div class="bar-row">
-        <span>زمن الانتظار فـ سلا (بلا تتبّع)</span>
-        <div class="track"><div class="fill warn" id="bar-sale"></div></div>
-        <strong id="val-sale">26 د</strong>
-      </div>
-      <div class="bar-row">
-        <span>مع TOUBISSI (تقدير الوصول)</span>
-        <div class="track"><div class="fill good" id="bar-toubissi"></div></div>
-        <strong id="val-toubissi">7 د</strong>
-      </div>
-    </div>
-
-    <div class="cities" id="cities">
-      <span>الرباط</span>
-      <span>سلا</span>
-      <span>العبور عبر أبي رقراق</span>
-      <span>تمارة</span>
-    </div>
-
-    <div class="cta" id="cta">شوف خطك المباشر على TOUBISSI</div>
+    <footer class="controls">
+      <span id="step-label">00–06ث: الانتظار</span>
+      <button type="button" id="replay">إعادة المشهد</button>
+    </footer>
   </main>
 
   <script src="script.js"></script>
